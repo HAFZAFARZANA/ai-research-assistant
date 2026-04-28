@@ -1,0 +1,731 @@
+/* 🌈 BRIGHT GRADIENT BACKGROUND */
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4, #a1c4fd);
+  background-size: 300% 300%;
+  animation: gradientMove 8s ease infinite;
+  color: #1f2937;
+}
+
+/* 🎬 ANIMATION */
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* 🧭 NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 40px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(12px);
+  color: #111;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.navbar h2 {
+  font-weight: bold;
+}
+
+.navbar button {
+  margin-left: 10px;
+  background: linear-gradient(45deg, #6366f1, #3b82f6);
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.navbar button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 10px #6366f1;
+}
+
+/* 📦 CONTAINER */
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+/* 🧊 GLASS CARDS */
+.card {
+  background: rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(15px);
+  padding: 25px;
+  margin-bottom: 25px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.02);
+}
+
+/* ✏ INPUTS */
+input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background: rgba(255,255,255,0.9);
+}
+
+input:focus {
+  box-shadow: 0 0 10px #6366f1;
+}
+
+/* 🔘 BUTTONS */
+button {
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Upload Button */
+.upload-btn {
+  background: linear-gradient(45deg, #3b82f6, #06b6d4);
+  color: white;
+}
+
+.upload-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #06b6d4;
+}
+
+/* Ask Button */
+.ask-btn {
+  background: linear-gradient(45deg, #22c55e, #4ade80);
+  color: white;
+}
+
+.ask-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #22c55e;
+}
+
+/* Logout Button */
+.logout-btn {
+  margin-top: 20px;
+  background: linear-gradient(45deg, #ef4444, #f87171);
+  color: white;
+}
+
+.logout-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px red;
+}
+
+/* 🔐 AUTH */
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* 🎯 ANSWER */
+.answer-box {
+  background: rgba(255,255,255,0.4);
+  border-left: 5px solid #22c55e;
+  padding: 15px;
+}
+
+/* ================= LANDING ================= */
+
+.landing-container {
+  min-height: 100vh;
+  color: #111;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 50px;
+}
+
+/* LEFT */
+.hero-left h1 {
+  font-size: 48px;
+  color: #111;
+  font-weight: bold;
+}
+
+.hero-left p {
+  font-size: 18px;
+  margin-top: 15px;
+  color: #374151;
+}
+
+/* BUTTON GROUP */
+.hero-buttons {
+  margin-top: 20px;
+}
+
+/* PRIMARY BUTTON */
+.primary-btn {
+  background: linear-gradient(45deg, #ff512f, #f09819);
+  color: white;
+  margin-right: 10px;
+}
+
+.primary-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px #ff512f;
+}
+
+/* SECONDARY BUTTON */
+.secondary-btn {
+  background: white;
+  color: #333;
+}
+
+.secondary-btn:hover {
+  transform: scale(1.1);
+}
+
+/* RIGHT IMAGE */
+.hero-right img {
+  width: 300px;
+  animation: float 3s infinite ease-in-out;
+}
+
+/* FLOAT */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-15px); }
+  100% { transform: translateY(0px); }
+}
+
+/* FEATURES */
+.features {
+  display: flex;
+  justify-content: space-around;
+  padding: 60px 20px;
+}
+
+/* FEATURE CARD */
+.feature-card {
+  width: 250px;
+  background: rgba(255,255,255,0.4);
+  backdrop-filter: blur(12px);
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.feature-card:hover {
+  transform: translateY(-12px) scale(1.05);
+  box-shadow: 0 0 20px rgba(0,0,0,0.2);
+}
+/* ================= AUTH UI UPGRADE ================= */
+
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* CARD */
+.auth-card {
+  width: 400px;
+  padding: 35px;
+  border-radius: 15px;
+  background: white;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+/* TITLE */
+.auth-title {
+  font-size: 28px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+/* LABEL */
+label {
+  display: block;
+  text-align: left;
+  margin-top: 15px;
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+/* INPUT */
+.auth-card input {
+  width: 100%;
+  padding: 14px;
+  border-radius: 8px;
+  border: none;
+  background: #f1f5f9;
+  font-size: 15px;
+}
+
+.auth-card input:focus {
+  outline: 2px solid #6366f1;
+}
+
+/* MAIN BUTTON */
+.main-btn {
+  width: 100%;
+  margin-top: 20px;
+  padding: 14px;
+  background: black;
+  color: white;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.main-btn:hover {
+  background: #111;
+  transform: scale(1.03);
+}
+
+/* GOOGLE BUTTON */
+.google-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background: white;
+  margin-bottom: 15px;
+  cursor: pointer;
+}
+
+.google-btn:hover {
+  background: #f9fafb;
+}
+
+/* DIVIDER */
+.divider {
+  margin: 10px 0;
+  color: gray;
+}
+
+/* FOOTER */
+.auth-footer {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.auth-footer span {
+  color: #2563eb;
+  cursor: pointer;
+  font-weight: bold;
+}
+/* ERROR TEXT */
+.error {
+  color: red;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+/* PASSWORD BOX */
+.password-box {
+  display: flex;
+  align-items: center;
+  background: #f1f5f9;
+  border-radius: 8px;
+}
+
+.password-box input {
+  flex: 1;
+  border: none;
+  background: transparent;
+}
+
+.password-box span {
+  padding: 10px;
+  cursor: pointer;
+}
+
+/* FORGOT PASSWORD */
+.forgot {
+  text-align: right;
+  font-size: 13px;
+  color: #2563eb;
+  cursor: pointer;
+  margin-top: 5px;
+}
+
+.forgot:hover {
+  text-decoration: underline;
+}
+/* ================= BACKGROUND UPGRADE ================= */
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  overflow-x: hidden;
+}
+
+/* 🌈 Animated gradient */
+body::before {
+  content: "";
+  position: fixed;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(45deg, #ff6ec4, #7873f5, #4facfe, #00f2fe);
+  animation: moveBg 12s ease infinite;
+  z-index: -2;
+  opacity: 0.3;
+}
+
+@keyframes moveBg {
+  0% { transform: translate(0,0); }
+  50% { transform: translate(-25%, -25%); }
+  100% { transform: translate(0,0); }
+}
+
+/* 🔵 Floating blobs */
+body::after {
+  content: "";
+  position: fixed;
+  width: 500px;
+  height: 500px;
+  top: 10%;
+  left: -100px;
+  background: radial-gradient(circle, #ff6ec4, transparent);
+  filter: blur(120px);
+  animation: floatBlob 8s ease-in-out infinite;
+  z-index: -1;
+}
+
+@keyframes floatBlob {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(60px); }
+  100% { transform: translateY(0px); }
+}
+
+/* 🟣 SECOND BLOB */
+.background-blob {
+  position: fixed;
+  width: 500px;
+  height: 500px;
+  bottom: 0;
+  right: -100px;
+  background: radial-gradient(circle, #6366f1, transparent);
+  filter: blur(120px);
+  animation: floatBlob2 10s ease-in-out infinite;
+  z-index: -1;
+}
+
+@keyframes floatBlob2 {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-60px); }
+  100% { transform: translateY(0px); }
+}
+/* CHAT CONTAINER */
+.chat-container {
+  max-width: 1900px;
+  margin: auto;
+  padding: 200px;
+}
+
+.chat-title {
+  text-align: center;
+  color: white;
+  margin-bottom: 20px;
+}
+
+/* CHAT BOX */
+.chat-box {
+  height: 500px;
+  overflow-y: auto;
+  padding: 20px;
+  border-radius: 15px;
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(10px);
+}
+
+/* BUBBLES */
+.chat-bubble {
+  max-width: 70%;
+  padding: 12px 15px;
+  margin: 10px 0;
+  border-radius: 15px;
+  font-size: 15px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+}
+
+/* USER MESSAGE */
+.chat-bubble.user {
+  background: #3b82f6;
+  color: white;
+  margin-left: auto;
+  border-bottom-right-radius: 0;
+}
+
+/* BOT MESSAGE */
+.chat-bubble.bot {
+  background: #e5e7eb;
+  color: #111;
+  margin-right: auto;
+  border-bottom-left-radius: 0;
+}
+
+/* TYPING EFFECT */
+.typing {
+  font-style: italic;
+  opacity: 0.8;
+}
+.chat-input {
+  display: flex;
+  padding: 15px;
+  background: rgba(255,255,255,0.2);
+}
+
+.chat-input input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+}
+
+.chat-input button {
+  margin-left: 10px;
+  padding: 12px 20px;
+  background: #2563eb;
+  color: white;
+}
+/* ===== PAGE ===== */
+.dashboard-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  height: 80vh;
+}
+
+.dashboard-title {
+  margin-bottom: 20px;
+  font-size: 32px;
+}
+
+/* ===== UPLOAD SECTION ===== */
+.upload-section {
+  width: 100%;
+  max-width: 700px;
+  text-align: center;
+}
+
+.upload-title {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+/* ===== UPLOAD BOX ===== */
+.upload-box {
+  border: 2px dashed rgba(255, 255, 255, 0.6);
+  border-radius: 16px;
+  padding: 50px;
+  cursor: pointer;
+
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+
+  transition: all 0.3s ease;
+}
+
+.upload-box:hover {
+  border-color: #00ffd5;
+  transform: scale(1.02);
+}
+
+/* Drag active */
+.upload-box.active {
+  border-color: #00ffd5;
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* Content */
+.upload-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.upload-main {
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.upload-sub {
+  margin-top: 8px;
+  font-size: 14px;
+  color: #444;
+}
+
+.file-name {
+  margin-top: 10px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* ===== BUTTON ===== */
+.upload-btn {
+  margin-top: 20px;
+  padding: 12px 28px;
+  font-size: 16px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: linear-gradient(135deg, #4f46e5, #06b6d4);
+  color: white;
+
+  cursor: pointer;
+}
+
+.upload-btn:hover {
+  transform: scale(1.05);
+}
+
+/* ===== LOGOUT ===== */
+.logout-btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+
+  background: #ef4444;
+  color: white;
+
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+/* Layout */
+.chat-layout {
+  display: flex;
+  height: 100vh;
+}
+
+/* Chat area */
+.chat-main {
+  flex: 1;
+  padding: 20px;
+  position: relative;
+}
+
+/* Chat messages */
+.chat-box {
+  height: 75vh;
+  overflow-y: auto;
+  padding-right: 10px;
+}
+
+/* Empty text */
+.empty-text {
+  color: #555;
+}
+
+/* Chat bubbles */
+.chat-bubble {
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 10px;
+  max-width: 70%;
+}
+
+/* User */
+.chat-bubble.user {
+  background: #4f46e5;
+  color: white;
+  margin-left: auto;
+}
+
+/* Bot */
+.chat-bubble.bot {
+  background: #e5e7eb;
+}
+
+/* Input area */
+.chat-input-area {
+  position: absolute;
+  bottom: 20px;
+  left: 0;
+  right: 20px;
+
+  display: flex;
+  gap: 10px;
+}
+
+.chat-input-area input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+}
+
+.chat-input-area button {
+  padding: 12px 20px;
+  background: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.new-chat-btn {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  background: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.new-chat-btn:hover {
+  background: #4338ca;
+}
+/* Navbar layout */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+}
+
+.nav-buttons button {
+  margin-left: 10px;
+}
+
+/* 🌙 DARK MODE */
+body.dark {
+  background: #0f172a;
+  color: #e2e8f0;
+}
+
+body.dark .navbar {
+  background: rgba(15, 23, 42, 0.8);
+}
+
+body.dark button {
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: white;
+}
+
+/* Smooth transition */
+* {
+  transition: all 0.3s ease;
+}
