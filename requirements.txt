@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-multipart
+pymongo
+sentence-transformers
+faiss-cpu
+transformers
+torch
+langchain
+pydantic
+python-dotenv
+PyPDF2
